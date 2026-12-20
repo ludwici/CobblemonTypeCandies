@@ -1,0 +1,21 @@
+{
+  "message.typecandies.incompatible": "This candy is incompatible with this Pokémon.",
+  "item.typecandies.normal_exp_candy": "Normal Exp. Candy",
+  "item.typecandies.fire_exp_candy": "Fire Exp. Candy",
+  "item.typecandies.water_exp_candy": "Water Exp. Candy",
+  "item.typecandies.electric_exp_candy": "Electric Exp. Candy",
+  "item.typecandies.grass_exp_candy": "Grass Exp. Candy",
+  "item.typecandies.ice_exp_candy": "Ice Exp. Candy",
+  "item.typecandies.fighting_exp_candy": "Fighting Exp. Candy",
+  "item.typecandies.poison_exp_candy": "Poison Exp. Candy",
+  "item.typecandies.ground_exp_candy": "Ground Exp. Candy",
+  "item.typecandies.flying_exp_candy": "Flying Exp. Candy",
+  "item.typecandies.psychic_exp_candy": "Psychic Exp. Candy",
+  "item.typecandies.bug_exp_candy": "Bug Exp. Candy",
+  "item.typecandies.rock_exp_candy": "Rock Exp. Candy",
+  "item.typecandies.ghost_exp_candy": "Ghost Exp. Candy",
+  "item.typecandies.dragon_exp_candy": "Dragon Exp. Candy",
+  "item.typecandies.dark_exp_candy": "Dark Exp. Candy",
+  "item.typecandies.steel_exp_candy": "Steel Exp. Candy",
+  "item.typecandies.fairy_exp_candy": "Fairy Exp. Candy"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "typecandies:item/dark_exp_candy"
+  }
+}

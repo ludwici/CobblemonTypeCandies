@@ -1,0 +1,21 @@
+{
+  "message.typecandies.incompatible": "Эта конфета не подходит этому покемону.",
+  "item.typecandies.normal_exp_candy": "Конфета опыта для покемонов обычного типа",
+  "item.typecandies.fire_exp_candy": "Конфета опыта для покемонов огненного типа",
+  "item.typecandies.water_exp_candy": "Конфета опыта для покемонов водного типа",
+  "item.typecandies.electric_exp_candy": "Конфета опыта для покемонов электрического типа",
+  "item.typecandies.grass_exp_candy": "Конфета опыта для покемонов травяного типа",
+  "item.typecandies.ice_exp_candy": "Конфета опыта для покемонов ледяного типа",
+  "item.typecandies.fighting_exp_candy": "Конфета опыта для покемонов боевого типа",
+  "item.typecandies.poison_exp_candy": "Конфета опыта для покемонов ядовитого типа",
+  "item.typecandies.ground_exp_candy": "Конфета опыта для покемонов земляного типа",
+  "item.typecandies.flying_exp_candy": "Конфета опыта для покемонов летающего типа",
+  "item.typecandies.psychic_exp_candy": "Конфета опыта для покемонов психического типа",
+  "item.typecandies.bug_exp_candy": "Конфета опыта для покемонов типа «Насекомое»",
+  "item.typecandies.rock_exp_candy": "Конфета опыта для покемонов каменного типа",
+  "item.typecandies.ghost_exp_candy": "Конфета опыта для покемонов призрачного типа",
+  "item.typecandies.dragon_exp_candy": "Конфета опыта для покемонов драконьего типа",
+  "item.typecandies.dark_exp_candy": "Конфета опыта для покемонов тёмного типа",
+  "item.typecandies.steel_exp_candy": "Конфета опыта для покемонов стального типа",
+  "item.typecandies.fairy_exp_candy": "Конфета опыта для покемонов волшебного типа"
+}

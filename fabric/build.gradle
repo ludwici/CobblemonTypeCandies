@@ -1,0 +1,63 @@
+plugins {
+    id 'com.gradleup.shadow'
+}
+
+architectury {
+    platformSetupLoomIde()
+    fabric()
+}
+
+configurations {
+    common
+    shadowBundle
+    compileClasspath.extendsFrom common
+    runtimeClasspath.extendsFrom common
+    developmentFabric.extendsFrom common
+
+    shadowBundle {
+        canBeResolved = true
+        canBeConsumed = false
+    }
+}
+
+dependencies {
+    modImplementation "net.fabricmc:fabric-loader:${rootProject.fabric_loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_api_version}"
+    modImplementation "net.fabricmc:fabric-language-kotlin:${rootProject.fabric_kotlin}"
+    modImplementation "com.cobblemon:fabric:${rootProject.cobblemon_version}"
+    modCompileOnly "software.bernie.geckolib:geckolib-fabric-${rootProject.geckolib_version}"
+
+    common(project(path: ':common', configuration: 'namedElements')) { transitive false }
+    shadowBundle project(path: ':common', configuration: 'transformProductionFabric')
+}
+
+processResources {
+    def props = [
+        version: project.version,
+        mod_id: rootProject.mod_id,
+        mod_name: rootProject.mod_name,
+        mod_description: rootProject.mod_description,
+        mod_author: rootProject.mod_author,
+        mod_license: rootProject.mod_license,
+        mod_url: rootProject.mod_url,
+        minecraft_version: rootProject.minecraft_version,
+        fabric_loader_version: rootProject.fabric_loader_version,
+        fabric_api_version: rootProject.fabric_api_version,
+        fabric_kotlin: rootProject.fabric_kotlin
+    ]
+    inputs.properties props
+    filesMatching('fabric.mod.json') { expand props }
+}
+
+shadowJar {
+    exclude 'architectury.common.json'
+    configurations = [project.configurations.shadowBundle]
+    archiveClassifier = 'dev-shadow'
+    destinationDirectory.set(layout.buildDirectory.dir('intermediates/jars'))
+}
+
+remapJar {
+    inputFile.set shadowJar.archiveFile
+    dependsOn shadowJar
+    archiveClassifier = null
+}
