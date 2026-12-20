@@ -20,5 +20,22 @@
   "item.typecandies.steel_exp_candy": "Type Exp. Candy",
   "item.typecandies.fairy_exp_candy": "Type Exp. Candy",
   "tooltip.typecandies.type": "Type: %s",
-  "tooltip.typecandies.experience": "XP: +%s"
+  "type.typecandies.normal": "Normal",
+  "type.typecandies.fire": "Fire",
+  "type.typecandies.water": "Water",
+  "type.typecandies.electric": "Electric",
+  "type.typecandies.grass": "Grass",
+  "type.typecandies.ice": "Ice",
+  "type.typecandies.fighting": "Fighting",
+  "type.typecandies.poison": "Poison",
+  "type.typecandies.ground": "Ground",
+  "type.typecandies.flying": "Flying",
+  "type.typecandies.psychic": "Psychic",
+  "type.typecandies.bug": "Bug",
+  "type.typecandies.rock": "Rock",
+  "type.typecandies.ghost": "Ghost",
+  "type.typecandies.dragon": "Dragon",
+  "type.typecandies.dark": "Dark",
+  "type.typecandies.steel": "Steel",
+  "type.typecandies.fairy": "Fairy"
 }

@@ -20,5 +20,22 @@
   "item.typecandies.steel_exp_candy": "Конфета опыта типа",
   "item.typecandies.fairy_exp_candy": "Конфета опыта типа",
   "tooltip.typecandies.type": "Тип: %s",
-  "tooltip.typecandies.experience": "Опыт: +%s"
+  "type.typecandies.normal": "Обычный",
+  "type.typecandies.fire": "Огненный",
+  "type.typecandies.water": "Водный",
+  "type.typecandies.electric": "Электрический",
+  "type.typecandies.grass": "Травяной",
+  "type.typecandies.ice": "Ледяной",
+  "type.typecandies.fighting": "Боевой",
+  "type.typecandies.poison": "Ядовитый",
+  "type.typecandies.ground": "Земляной",
+  "type.typecandies.flying": "Летающий",
+  "type.typecandies.psychic": "Психический",
+  "type.typecandies.bug": "Насекомое",
+  "type.typecandies.rock": "Каменный",
+  "type.typecandies.ghost": "Призрачный",
+  "type.typecandies.dragon": "Драконий",
+  "type.typecandies.dark": "Тёмный",
+  "type.typecandies.steel": "Стальной",
+  "type.typecandies.fairy": "Волшебный"
 }

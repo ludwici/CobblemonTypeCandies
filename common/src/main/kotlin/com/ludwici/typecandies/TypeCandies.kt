@@ -2,7 +2,6 @@ package com.ludwici.typecandies
 
 import com.cobblemon.mod.common.CobblemonItems
 import com.cobblemon.mod.common.api.item.PokemonSelectingItem
-import com.cobblemon.mod.common.item.interactive.CandyItem
 import com.cobblemon.mod.common.pokemon.Pokemon
 import com.cobblemon.mod.common.util.party
 import net.minecraft.ChatFormatting
@@ -48,9 +47,10 @@ class TypeCandyItem(private val type: String) : Item(Properties()), PokemonSelec
 
     override fun appendHoverText(stack: ItemStack, context: TooltipContext, tooltip: MutableList<Component>, flag: TooltipFlag) {
         super.appendHoverText(stack, context, tooltip, flag)
-        val typeName = Component.translatable("cobblemon.type.$type")
+        val typeName = Component.translatable("type.typecandies.$type")
         tooltip.add(Component.translatable("tooltip.typecandies.type", typeName).withStyle(ChatFormatting.GRAY))
-        tooltip.add(Component.translatable("tooltip.typecandies.experience", CandyItem.DEFAULT_M_CANDY_YIELD).withStyle(ChatFormatting.GREEN))
+        val candy = CobblemonItems.EXPERIENCE_CANDY_M
+        tooltip.add(Component.translatable("${candy.descriptionId}.tooltip").withStyle(ChatFormatting.GRAY))
     }
 
     override fun use(level: Level, player: Player, hand: InteractionHand): InteractionResultHolder<ItemStack> {
