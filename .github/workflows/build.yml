@@ -29,7 +29,7 @@ jobs:
         run: ./gradlew :${{ matrix.loader }}:build --no-daemon --stacktrace
       - name: Read mod version
         id: version
-        run: echo "version=$(sed -n 's/^mod_version=0.1.0
+        run: echo "version=$(sed -n 's/^mod_version=//p' gradle.properties)" >> "$GITHUB_OUTPUT"
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
