@@ -1,4 +1,5 @@
 {
+  "itemGroup.typecandies": "Конфеты по типам",
   "message.typecandies.incompatible": "Эта конфета не подходит этому покемону.",
   "item.typecandies.normal_exp_candy": "Конфета опыта для покемонов обычного типа",
   "item.typecandies.fire_exp_candy": "Конфета опыта для покемонов огненного типа",

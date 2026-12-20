@@ -8,6 +8,6 @@ Install on both the client and server with Cobblemon 1.8.4 for Minecraft 1.21.1.
 
 ## Trying the prototype
 
-Find the candies in the Food & Drinks creative tab or run `/give @s typecandies:water_exp_candy 4`. Survival acquisition is not configured yet.
+Find the candies in the Type Candies or Food & Drinks creative tab or run `/give @s typecandies:water_exp_candy 4`. Survival acquisition is not configured yet.
 
 Build with Java 21 using `./gradlew :fabric:build :neoforge:build`.
