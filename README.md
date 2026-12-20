@@ -6,8 +6,12 @@ Right-click with a candy to choose a party member or use it directly on your own
 
 Install on both the client and server with Cobblemon 1.8.4 for Minecraft 1.21.1. Fabric and NeoForge builds are available through GitHub Actions.
 
-## Trying the prototype
+## Using the candies
 
 Find the candies in the Type Candies creative tab or run `/give @s typecandies:water_exp_candy 4`. Hover over a candy to see its type and base XP. Survival acquisition is not configured yet.
 
 Build with Java 21 using `./gradlew :fabric:build :neoforge:build`.
+
+## License
+
+[LGPL-3.0-only](LICENSE). See also [COPYING](COPYING).

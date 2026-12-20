@@ -13,6 +13,7 @@
     "issues": "${mod_url}/issues"
   },
   "license": "${mod_license}",
+  "icon": "assets/typecandies/textures/item/fire_exp_candy.png",
   "environment": "*",
   "entrypoints": {
     "main": [

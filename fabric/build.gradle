@@ -45,6 +45,8 @@ processResources {
         fabric_api_version: rootProject.fabric_api_version,
         fabric_kotlin: rootProject.fabric_kotlin
     ]
+    from(rootProject.file('LICENSE'))
+    from(rootProject.file('COPYING'))
     inputs.properties props
     filesMatching('fabric.mod.json') { expand props }
 }
