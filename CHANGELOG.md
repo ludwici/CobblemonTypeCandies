@@ -1,0 +1,1 @@
+- Added the `typecandies:type_candies` item tag containing all 18 type candies.

@@ -8,7 +8,7 @@ Install on both the client and server with Cobblemon 1.8.4 for Minecraft 1.21.1.
 
 ## Using the candies
 
-Find the candies in the Type Candies creative tab or run `/give @s typecandies:water_exp_candy 4`. Hover over a candy to see its type and base XP. Survival acquisition is not configured yet.
+Find the candies in the Type Candies creative tab or run `/give @s typecandies:water_exp_candy 4`. Hover over a candy to see its type and base XP. Survival acquisition is not configured yet. All candies are included in the `#typecandies:type_candies` item tag.
 
 Build with Java 21 using `./gradlew :fabric:build :neoforge:build`.
 

@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "typecandies:normal_exp_candy",
+    "typecandies:fire_exp_candy",
+    "typecandies:water_exp_candy",
+    "typecandies:electric_exp_candy",
+    "typecandies:grass_exp_candy",
+    "typecandies:ice_exp_candy",
+    "typecandies:fighting_exp_candy",
+    "typecandies:poison_exp_candy",
+    "typecandies:ground_exp_candy",
+    "typecandies:flying_exp_candy",
+    "typecandies:psychic_exp_candy",
+    "typecandies:bug_exp_candy",
+    "typecandies:rock_exp_candy",
+    "typecandies:ghost_exp_candy",
+    "typecandies:dragon_exp_candy",
+    "typecandies:dark_exp_candy",
+    "typecandies:steel_exp_candy",
+    "typecandies:fairy_exp_candy"
+  ]
+}
